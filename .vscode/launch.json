@@ -1,0 +1,42 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TestSimpleTask",
+            "request": "launch",
+            "mainClass": "TestSimpleTask",
+            "projectName": "Ciber_Fisicos_84ba86d"
+        },
+        {
+            "type": "java",
+            "name": "GraficoComparativo",
+            "request": "launch",
+            "mainClass": "GraficoComparativo",
+            "projectName": "Ciber_Fisicos_84ba86d"
+        },
+        {
+            "type": "java",
+            "name": "Model1to1",
+            "request": "launch",
+            "mainClass": "Model1to1",
+            "projectName": "Ciber_Fisicos_84ba86d"
+        },
+        {
+            "type": "java",
+            "name": "ModelNM",
+            "request": "launch",
+            "mainClass": "ModelNM",
+            "projectName": "Ciber_Fisicos_84ba86d"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
